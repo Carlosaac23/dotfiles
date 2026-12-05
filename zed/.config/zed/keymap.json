@@ -14,19 +14,19 @@
   {
     "context": "Workspace",
     "bindings": {
-      "ctrl-\\": "terminal_panel::ToggleFocus"
+      "ctrl-}": "terminal_panel::ToggleFocus"
     }
   },
   {
     "context": "Editor",
     "bindings": {
-      "ctrl-\\": "terminal_panel::ToggleFocus"
+      "ctrl-}": "terminal_panel::ToggleFocus"
     }
   },
   {
     "context": "Terminal",
     "bindings": {
-      "ctrl-\\": "workspace::ToggleBottomDock",
+      "ctrl-}": "workspace::ToggleBottomDock",
       "ctrl-1": "workspace::ActivatePaneUp"
     }
   }
