@@ -136,6 +136,7 @@ alias apti='sudo apt install'
 alias aptrm='sudo apt remove'
 alias apta='sudo apt autoremove'
 alias vs='code .'
+alias z='zed .'
 
 export PATH="$HOME/.local/bin:$PATH"
 
