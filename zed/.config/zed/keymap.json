@@ -29,5 +29,16 @@
       "ctrl-}": "workspace::ToggleBottomDock",
       "ctrl-1": "workspace::ActivatePaneUp"
     }
+  },
+  {
+    "context": "ProjectPanel",
+    "bindings": {
+      "delete": [
+        "project_panel::Trash",
+        {
+          "skip_prompt": true
+        }
+      ]
+    }
   }
 ]
