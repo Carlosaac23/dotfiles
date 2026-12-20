@@ -1,6 +1,7 @@
 {
   "oxc.enable": true,
   "oxc.path.node": "/home/carlos/.local/share/fnm/aliases/default/bin/node",
+  "ruff.configuration": { "indent-width": 2 },
   "editor.defaultFormatter": "oxc.oxc-vscode",
   "editor.formatOnSave": true,
   "editor.formatOnType": true,
@@ -143,7 +144,11 @@
     },
   },
   "[python]": {
-    "editor.defaultFormatter": "ms-python.autopep8",
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.codeActionsOnSave": {
+      "source.organizeImports.ruff": "explicit",
+    },
   },
   "[c]": {
     "editor.defaultFormatter": "ms-vscode.cpptools",
@@ -164,6 +169,7 @@
     "https://raw.githubusercontent.com/DavidAnson/markdownlint/": true,
     "https://ui.shadcn.com/schema.json": true,
     "https://openapi.vercel.sh/vercel.json": true,
+    "https://opencode.ai/config.json": true,
   },
   "errorLens.messageEnabled": false,
   "git.openRepositoryInParentFolders": "always",
@@ -178,4 +184,5 @@
   "git.confirmSync": false,
   "debug.onTaskErrors": "showErrors",
   "redhat.telemetry.enabled": false,
+  "python.analysis.typeCheckingMode": "basic",
 }
